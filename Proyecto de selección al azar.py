@@ -14,7 +14,7 @@ class LineaResultado(tk.Frame):
         super().__init__(
 
             parentFrame
-            ,height='100'
+            ,height='50'
             ,width='950'
             ,background='#4F4C69'
             ,**kwargs
@@ -93,7 +93,7 @@ i_TOTAL_ELEGIDOS = 4 # Cantidad máxima de personas electas por el programa
 
 ############ Sección de configuración de la ventana principal ##########
 ventanaPrincipal.title('Programa de selección por turno V0.1')
-ventanaPrincipal.geometry('1024x768')
+ventanaPrincipal.geometry('1024x608')
 ventanaPrincipal.resizable(width=False, height=False)
 ######  Sección de instanciación de widgets ######################
 lbl_TituloPrincipal = ttk.Label(
@@ -112,7 +112,7 @@ lbl_NumeroParticipantes = ttk.Label(
     ,font=("TkDefaultFont", 12)
     
 )# Fin de la instancia de la etiqueta
-lbl_NumeroParticipantes.place(x=600, y=150)
+lbl_NumeroParticipantes.place(x=400, y=85)
 lbl_numeroParticipantes = ttk.Label(
 
     ventanaPrincipal
@@ -121,7 +121,7 @@ lbl_numeroParticipantes = ttk.Label(
     ,font=("TkDefaultFont", 16)
     
 )# Fin de la instancia de caja de texto
-lbl_numeroParticipantes.place(x=600, y=170)
+lbl_numeroParticipantes.place(x=750, y=85)
 btn_eligeCandidatos = ttk.Button(
 
     ventanaPrincipal
@@ -131,7 +131,7 @@ btn_eligeCandidatos = ttk.Button(
     #,font=("TkDefaultFont", 16)
 
 )# Fin de la instancia del botón de selección
-btn_eligeCandidatos.place(x=200, y=160)
+btn_eligeCandidatos.place(x=140, y=85)
 fieldSet = tk.LabelFrame(
 
     ventanaPrincipal
@@ -140,16 +140,16 @@ fieldSet = tk.LabelFrame(
     ,background='#4F4C69'
     ,foreground='#0099ff'
     ,width='984'
-    ,height='560'
+    ,height='460'
 
 )# Fin de la instancia del marco para la salida de resultados
-fieldSet.place(x=20, y=200)
+fieldSet.place(x=20, y=130)
 i_posicionVertical = 35
 for elegido in lst_seleccionados:
 
     linea = LineaResultado(fieldSet, elegido)
     linea.place(x=20, y=i_posicionVertical)
-    i_posicionVertical += 120
+    i_posicionVertical += 90
 
 # Fin del for que itera por la lista de los seleccionados'''
 ventanaPrincipal.mainloop()
