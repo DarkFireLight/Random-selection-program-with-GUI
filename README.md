@@ -127,7 +127,7 @@ The window opens at a fixed 1024×768 size (it cannot be resized) and shows the 
 - **`Candidatos.txt` must sit next to the script.** The file is opened with a relative path, so running the script from another directory will fail with `FileNotFoundError`.
 - **Names keep their trailing newline.** Lines are read with `readlines()` without stripping, so each stored name ends with `\n` — harmless for display, but it means the same name written twice with different spacing is treated as two different candidates.
 - **Fixed number of winners.** The draw always selects 4 (`i_TOTAL_ELEGIDOS = 4`). Change that constant if you need a different count.
-- **Fixed window size.** The 1024×768 window is not resizable.
+- **Fixed window size.** The window is not resizable.
 
 ---
 
