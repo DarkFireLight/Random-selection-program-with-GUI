@@ -27,7 +27,8 @@
 
 ## Demo
 
-> *[Placeholder: add a screenshot of the window — the header, the participant count, the button and the four "Nombre del elegido" rows. One PNG is enough to make this repo instantly understandable.]*
+<img width="1146" height="767" alt="Inicio" src="https://github.com/user-attachments/assets/e8c02e70-39e7-489d-b34a-939fdca4791e" />
+
 
 ---
 
@@ -103,7 +104,8 @@ The window opens at a fixed 1024×768 size (it cannot be resized) and shows the 
 > [!TIP]
 > Clicking the button again performs a brand-new draw — the previous four names are simply replaced.
 
-> **[Placeholder]: add a real screenshot or a 10-second GIF of a draw here. For a GUI app, that is worth more than any paragraph.]**
+<img width="480" height="270" alt="Excecution" src="https://github.com/user-attachments/assets/297c073f-294c-46d8-bcf9-9a8eb82fd64c" />
+
 
 ---
 
